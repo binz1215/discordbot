@@ -1,0 +1,22 @@
+{
+  "name": "discordbot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/binz1215/discordbot.git"
+  },
+  "author": "hyebinle",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/binz1215/discordbot/issues"
+  },
+  "homepage": "https://github.com/binz1215/discordbot#readme",
+  "description": "",
+  "dependencies": {
+    "discord.js": "^14.22.1"
+  }
+}
